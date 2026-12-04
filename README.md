@@ -156,45 +156,11 @@ Combines structured schema grounding with an evaluation layer that compares gene
 
 </details>
 
-<details>
-<summary><b>🛣️ SafeRoute - FounderHacks 2026</b></summary>
-<br/>
 
-A hackathon-built application that helps users plan safer routes using contextual risk signals.
 
-| | |
-|:--|:--|
-| **Stack** | Python · APIs · Geospatial Data · Full-Stack UI |
-| **Scale** | Real-time route scoring over mapped data |
-| **Performance** | Rapid prototyping under hackathon constraints |
-| **Security** | Privacy-conscious location handling |
-| **Impact** | Built and shipped end-to-end at FounderHacks 2026 |
-| **Repository** | [github.com/loichoi18/SafeRoute](https://github.com/loichoi18) |
 
-Demonstrates the ability to scope, build, and demo a working full-stack product under extreme time pressure - from idea to functioning prototype.
 
-</details>
 
-<details>
-<summary><b>⚙️ Go Unit Converter</b></summary>
-<br/>
-
-A lightweight, fast unit-conversion web app written in Go.
-
-| | |
-|:--|:--|
-| **Stack** | Go · HTML · CSS |
-| **Scale** | Multiple measurement categories & units |
-| **Performance** | Compiled Go backend with minimal latency |
-| **Security** | Stateless, dependency-light service |
-| **Impact** | Showcases backend engineering breadth beyond Python |
-| **Repository** | [github.com/loichoi18/Unit-Coverter](https://github.com/loichoi18/Unit-Coverter) |
-
-A focused exercise in writing clean, idiomatic Go - proving language range beyond the ML stack.
-
-</details>
-
----
 
 
 
