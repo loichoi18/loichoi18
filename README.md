@@ -47,10 +47,10 @@ I'm an **AI Engineer internship seeker**  focused on shipping reliable, producti
 
 I work across the stack with a **product engineering mindset**, owning the path from problem definition to a deployed, observable, maintainable system.
 
-- 🤖 **AI / ML** — RAG architectures, LLM evaluation & observability, hallucination detection, multi-agent orchestration, deep learning (CNNs, Transformers).
-- 🛠️ **Software Engineering** — clean APIs, typed services, automated testing, CI/CD, performance-minded systems design.
-- 🌐 **Full-Stack** — React frontends, Python/Node backends, relational data modelling, cloud deployment.
-- 📊 **Data & MLOps** — pipelines, model regression detection, evaluation metrics, drift and reliability monitoring.
+- 🤖 **AI / ML** - RAG architectures, LLM evaluation & observability, hallucination detection, multi-agent orchestration, deep learning (CNNs, Transformers).
+- 🛠️ **Software Engineering** - clean APIs, typed services, automated testing, CI/CD, performance-minded systems design.
+- 🌐 **Full-Stack** - React frontends, Python/Node backends, relational data modelling, cloud deployment.
+- 📊 **Data & MLOps** - pipelines, model regression detection, evaluation metrics, drift and reliability monitoring.
 
 > **Open To:** AI/ML Engineering Internships · Data Analytics Roles · Graduate Programs · Open Source Collaboration
 
@@ -157,7 +157,7 @@ Combines structured schema grounding with an evaluation layer that compares gene
 </details>
 
 <details>
-<summary><b>🛣️ SafeRoute — FounderHacks 2026</b></summary>
+<summary><b>🛣️ SafeRoute - FounderHacks 2026</b></summary>
 <br/>
 
 A hackathon-built application that helps users plan safer routes using contextual risk signals.
@@ -171,7 +171,7 @@ A hackathon-built application that helps users plan safer routes using contextua
 | **Impact** | Built and shipped end-to-end at FounderHacks 2026 |
 | **Repository** | [github.com/loichoi18/SafeRoute](https://github.com/loichoi18) |
 
-Demonstrates the ability to scope, build, and demo a working full-stack product under extreme time pressure — from idea to functioning prototype.
+Demonstrates the ability to scope, build, and demo a working full-stack product under extreme time pressure - from idea to functioning prototype.
 
 </details>
 
@@ -190,7 +190,7 @@ A lightweight, fast unit-conversion web app written in Go.
 | **Impact** | Showcases backend engineering breadth beyond Python |
 | **Repository** | [github.com/loichoi18/Unit-Coverter](https://github.com/loichoi18/Unit-Coverter) |
 
-A focused exercise in writing clean, idiomatic Go — proving language range beyond the ML stack.
+A focused exercise in writing clean, idiomatic Go - proving language range beyond the ML stack.
 
 </details>
 
@@ -333,7 +333,7 @@ Lucas:
 
 <div align="center">
 
-> *"Reliable AI isn't built in demos — it's engineered in the details."*
+> *"Reliable AI isn't built in demos - it's engineered in the details."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:8B5CF6,100:6366F1&height=140&section=footer"/>
 
